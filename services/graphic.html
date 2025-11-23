@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Graphics Design Service - Qodebyte Digital Solution</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<!-- AOS (animations) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0051ff",
+                        "accent": "#0AB1FF",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#0f1523",
+                        "text-light": "#0A0A0A",
+                        "text-dark": "#f5f6f8",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#182235",
+                        "border-light": "#cdd6ea",
+                        "border-dark": "#2a3b5a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+
+    <!-- Header (from landing page) -->
+  <header class="sticky top-0 z-40 w-full border-b border-gray-200/50 dark:border-gray-800/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm" data-aos="fade-down">
+    <div class="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
+      <!-- left: logo + brand -->
+      <div class="flex items-center gap-3">
+        <a href="#" class="flex items-center gap-3">
+          <img id="site-logo" src="/images/logo.PNG" alt="Qodebyte" style="height:48px;width:auto;object-fit:contain" onerror="this.style.display='none'"/>
+        </a>
+      </div>
+
+      <!-- mobile toggle -->
+      <div class="flex items-center gap-4 md:hidden">
+        <button id="nav-toggle" aria-label="Open menu" class="inline-flex items-center justify-center rounded-md p-2 text-text-muted-light hover:bg-gray-100 dark:hover:bg-gray-800">
+          <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- nav (desktop) + CTA -->
+      <div class="hidden md:flex md:items-center md:gap-6">
+        <nav class="hidden items-center gap-8 md:flex">
+          <!-- explicit color classes added to match landing page (subtle gray + hover primary) -->
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/index.html">Home</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/about.html">About Us</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/service.html">Service</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/contact.html">Contact</a>
+        </nav>
+
+        <!-- KEEP the Get a Free Quote CTA exactly as on the landing page -->
+        <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200/50 dark:border-gray-800/50 bg-background-light/95 dark:bg-background-dark/95">
+      <div class="container mx-auto px-4 py-4">
+        <nav class="flex flex-col gap-2">
+          <!-- mobile links updated to same color family -->
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/index.html">Home</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/about.html">About Us</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/service.html">Service</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/contact.html">Contact</a>
+          <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!-- end header --> 
+<main class="flex-1">
+<section class="bg-background-light dark:bg-background-dark py-10"   data-aos="fade-up">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-[960px] mx-auto">
+<div class="@container">
+<div class="flex flex-col gap-6 px-4 py-10 @[480px]:gap-8 @[864px]:flex-row @[864px]:items-center">
+<div class="flex flex-col gap-6 @[480px]:min-w-[400px] @[480px]:gap-8 @[864px]:justify-center @[864px]:w-1/2">
+<div class="flex flex-col gap-2 text-left">
+<h1 class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Stunning Graphics Design That Captivates</h1>
+<h2 class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Transform your brand with professional, eye-catching graphics that tell your story and drive engagement.</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em]">
+<span class="truncate">Get a Quote</span>
+</button>
+</div>
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg @[480px]:h-auto @[480px]:min-w-[400px] @[864px]:w-1/2" data-alt="Abstract graphic design elements in blue and white" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCHs4cnrPA8BKgP7Go2gOgN59-lmyW0oo4-np130Iq3ZBDWEBRrO99EQdjpQ2oUVGoGrSnIej_MBEFpLM-27ubHLu_JpQvoQ7G3bO_PomskHcMoTC6y8hp3SgeqdMRonUsTdvTlsMs9CMNST5v5uDwdHRgpxtCJJBAyz5W-I8KKcMD4yKWWGvNRjWD8B1SHD06PrF5kvfD4FpYcQw3Z2IhcAdlts1Yqx8kxcULOA2QpEJzGi8U5dsXy-eChIYhkz5SFDRNQ5HQ0bsfF");'></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10" data-aos="fade-left">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-[960px] mx-auto">
+<div class="flex flex-col gap-10 px-4 py-10 @container">
+<div class="flex flex-col gap-4 text-center">
+<h1 class="text-text-light dark:text-text-dark tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px] mx-auto">Elevate Your Brand with Professional Design</h1>
+<p class="text-text-light/80 dark:text-text-dark/80 text-base font-normal leading-normal max-w-[720px] mx-auto">Our graphics design service provides everything you need to build a powerful visual identity, from stunning marketing materials to engaging social media content.</p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-3 p-0">
+<div class="flex flex-1 gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined" style="font-size: 24px;">palette</span></div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Creative Excellence</h2>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Our team of expert designers crafts visually compelling graphics that are tailored to your unique brand.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined" style="font-size: 24px;">ads_click</span></div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Strategic Approach</h2>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">We focus on creating designs that not only look good but also achieve your business objectives.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+<div class="text-primary"><span class="material-symbols-outlined" style="font-size: 24px;">inventory_2</span></div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">All-in-One Solution</h2>
+<p class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">Get all your design needs met in one place, ensuring brand consistency across all platforms.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10 bg-background-light dark:bg-background-dark"  data-aos="zoom-in">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-[960px] mx-auto">
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 text-center">What's Included</h2>
+<div class="grid grid-cols-1 @[480px]:grid-cols-2 gap-x-8 px-4 py-4">
+<label class="flex gap-x-3 py-3 flex-row items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal">Custom Posters &amp; Banners</p>
+</label>
+<label class="flex gap-x-3 py-3 flex-row items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal">Professional Flyers &amp; Brochures</p>
+</label>
+<label class="flex gap-x-3 py-3 flex-row items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal">Engaging Digital Ads</p>
+</label>
+<label class="flex gap-x-3 py-3 flex-row items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal">Creative Social Media Graphics</p>
+</label>
+<label class="flex gap-x-3 py-3 flex-row items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal">Flexible Monthly Plans Available</p>
+</label>
+<label class="flex gap-x-3 py-3 flex-row items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<p class="text-text-light dark:text-text-dark text-base font-normal leading-normal">Brand Identity &amp; Logo Design</p>
+</label>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10"  data-aos="slide-up">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-[960px] mx-auto">
+<div class="text-center mb-8">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold tracking-tight sm:text-4xl">Pricing Summary</h2>
+<p class="mt-2 text-lg text-text-light/80 dark:text-text-dark/80">Choose the plan that's right for your business.</p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-6 px-4 py-3">
+<div class="flex flex-1 flex-col gap-4 rounded-lg border border-solid border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Basic</h3>
+<p class="flex items-baseline gap-1 text-text-light dark:text-text-dark">
+<span class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em]">$499</span>
+<span class="text-text-light dark:text-text-dark text-base font-bold leading-tight">/one-time</span>
+</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/30 text-primary dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Choose Plan</span>
+</button>
+<div class="flex flex-col gap-2">
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>2 Design Concepts</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Up to 5 Revisions</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Print-Ready Files</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Standard Licensing</div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-4 rounded-lg border border-solid border-primary bg-card-light dark:bg-card-dark p-6 relative">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<h3 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Pro</h3>
+<p class="text-white text-xs font-medium leading-normal tracking-[0.015em] rounded-full bg-primary px-3 py-[3px] text-center">Most Popular</p>
+</div>
+<p class="flex items-baseline gap-1 text-text-light dark:text-text-dark">
+<span class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em]">$999</span>
+<span class="text-text-light dark:text-text-dark text-base font-bold leading-tight">/month</span>
+</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Choose Plan</span>
+</button>
+<div class="flex flex-col gap-2">
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>5 Design Concepts</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Unlimited Revisions</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Source Files Included</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Dedicated Designer</div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-4 rounded-lg border border-solid border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6">
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light dark:text-text-dark text-base font-bold leading-tight">Enterprise</h3>
+<p class="flex items-baseline gap-1 text-text-light dark:text-text-dark">
+<span class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em]">$1,899</span>
+<span class="text-text-light dark:text-text-dark text-base font-bold leading-tight">/month</span>
+</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 dark:bg-primary/30 text-primary dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Contact Us</span>
+</button>
+<div class="flex flex-col gap-2">
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Unlimited Design Requests</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Priority Support</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Brand Guidelines</div>
+<div class="text-[13px] font-normal leading-normal flex gap-3 text-text-light dark:text-text-dark"><span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>Dedicated Account Manager</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10 bg-background-light dark:bg-background-dark" data-aos="zoom-out">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-[960px] mx-auto">
+<div class="text-center mb-10">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold tracking-tight sm:text-4xl">Our Work</h2>
+<p class="mt-4 text-lg text-text-light/80 dark:text-text-dark/80">Check out some of our recent design projects.</p>
+</div>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+<div class="group overflow-hidden rounded-lg bg-card-light dark:bg-card-dark shadow-md">
+<div class="aspect-w-4 aspect-h-3"><img alt="Portfolio item 1" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiw2I3he7efOWGG7AaGNOU7WBE9vYzMmZeTpxaHL2cwnzeKUrLNyL6-cEPGm8dFNTKCksgBofi_Vn1dtq_3xgmBIT70hpuTcQADP4qHDeZGpF-Pg4YJtJ-2wlNufGmanNaBdO4Xa3TTt4f8XdU2-BLycntIT5D12meuocBRCFHN9e3_upQeVkgqej5g5X7yXo4L73pKtP1Iwz0K0qPX1oHb9ef8Ig4ynk06-hESypPnXy95I_R-AQ24enaaocBzVO3hMIBIYojgTJN"/></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark">E-commerce Brand Identity</h3>
+<p class="mt-2 text-sm text-text-light/80 dark:text-text-dark/80">Complete visual identity design for an online retail startup.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-lg bg-card-light dark:bg-card-dark shadow-md">
+<div class="aspect-w-4 aspect-h-3"><img alt="Portfolio item 2" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWTYE5yLdEr3nfvtbuUraKDWW62xnbpdt72OUfuhUKOsmcS4zQmfNOXQsjp6lrCEkVWkfEQL7O2TDHmtabJNQfSrSTZ1APiucBZ5o7A8GvD0wAx5D4LDFCsC0z8I8ACKYfyFR6N4WYnZH9SgJklpaqwarq9q9baMAG7v1xGRNM1xtf3Q5yx-asOJXiQwR-s6wXx4ljgtYnZLMbyEs8vNgp1jPsQkrHGK_QokJOg0zpKl3K4nzd7A_j-5p4pCFqRRT9KjbuLP3klmLF"/></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark">Social Media Campaign</h3>
+<p class="mt-2 text-sm text-text-light/80 dark:text-text-dark/80">A series of engaging graphics for a successful marketing campaign.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-lg bg-card-light dark:bg-card-dark shadow-md">
+<div class="aspect-w-4 aspect-h-3"><img alt="Portfolio item 3" class="h-full w-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkbsuLmrd5R92C0pu953MdvV3KY9vstsGWdRpV0ThnYTm7_psqtjomWPnw9F5zbQHynzS87gDYaxdF8DsJ_Y34ImnrE40ZyR3EYU6hKSp0mlUJxXbw8h9uClFnb35Vn6kA5_-PY7buNu_u4hdof6wZLYY3m1iWQLC5TlF7e9KEFg5UuqIyasX66_uEiQbTBAeEcSPc0L4Vy8HG41IQUayInkv7KEvoKnLK8u1uIKlZuvCjcMKvPvxR-zY0YXWPTHW16bfXOfkZ5m_J"/></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark">Marketing Brochure</h3>
+<p class="mt-2 text-sm text-text-light/80 dark:text-text-dark/80">Professional print materials for a corporate client.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10" data-aos="flip-up">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-[960px] mx-auto">
+<div class="text-center mb-12">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold tracking-tight sm:text-4xl">Our Design Process</h2>
+<p class="mt-4 text-lg text-text-light/80 dark:text-text-dark/80">A simple, transparent process to bring your vision to life.</p>
+</div>
+<div class="grid grid-cols-1 gap-12 md:grid-cols-3">
+<div class="text-center">
+<div class="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">lightbulb</span>
+</div>
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark">1. Discovery &amp; Briefing</h3>
+<p class="mt-2 text-text-light/80 dark:text-text-dark/80">We start by understanding your goals, audience, and vision for the project.</p>
+</div>
+<div class="text-center">
+<div class="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">draw</span>
+</div>
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark">2. Design &amp; Feedback</h3>
+<p class="mt-2 text-text-light/80 dark:text-text-dark/80">Our creatives get to work, providing initial concepts for your review and feedback.</p>
+</div>
+<div class="text-center">
+<div class="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">rocket_launch</span>
+</div>
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark">3. Finalization &amp; Delivery</h3>
+<p class="mt-2 text-text-light/80 dark:text-text-dark/80">After revisions, we deliver all final, high-quality files ready for you to use.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-10 bg-background-light dark:bg-background-dark" data-aos="fade-right">
+<div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-10">
+<h2 class="text-text-light dark:text-text-dark text-3xl font-bold sm:text-4xl">Frequently Asked Questions</h2>
+<p class="mt-4 text-lg text-text-light/80 dark:text-text-dark/80">Have questions? We have answers. If you can't find what you're looking for, feel free to contact us.</p>
+</div>
+<div class="space-y-4">
+<details class="group rounded-lg bg-card-light dark:bg-card-dark p-6 [&amp;_summary::-webkit-details-marker]:hidden border border-border-light dark:border-border-dark">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 text-text-light dark:text-text-dark">
+<h2 class="font-medium">What is the turnaround time for design projects?</h2>
+<span class="relative h-5 w-5 shrink-0">
+<span class="material-symbols-outlined absolute inset-0 opacity-100 group-open:opacity-0">add_circle</span>
+<span class="material-symbols-outlined absolute inset-0 opacity-0 group-open:opacity-100">remove_circle</span>
+</span>
+</summary>
+<p class="mt-4 leading-relaxed text-text-light/80 dark:text-text-dark/80">Turnaround time varies depending on the project scope. Simple graphics can be delivered in 1-2 business days, while larger projects like brochures or brand guides may take 1-2 weeks. We'll provide a clear timeline before we start.</p>
+</details>
+<details class="group rounded-lg bg-card-light dark:bg-card-dark p-6 [&amp;_summary::-webkit-details-marker]:hidden border border-border-light dark:border-border-dark">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 text-text-light dark:text-text-dark">
+<h2 class="font-medium">In what formats will I receive the final files?</h2>
+<span class="relative h-5 w-5 shrink-0">
+<span class="material-symbols-outlined absolute inset-0 opacity-100 group-open:opacity-0">add_circle</span>
+<span class="material-symbols-outlined absolute inset-0 opacity-0 group-open:opacity-100">remove_circle</span>
+</span>
+</summary>
+<p class="mt-4 leading-relaxed text-text-light/80 dark:text-text-dark/80">You'll receive all the files you need for both web and print. This typically includes JPG, PNG, and PDF formats. Source files (e.g., Adobe Illustrator, Photoshop) are included with our Pro and Enterprise plans.</p>
+</details>
+<details class="group rounded-lg bg-card-light dark:bg-card-dark p-6 [&amp;_summary::-webkit-details-marker]:hidden border border-border-light dark:border-border-dark">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5 text-text-light dark:text-text-dark">
+<h2 class="font-medium">How many revisions are included in a project?</h2>
+<span class="relative h-5 w-5 shrink-0">
+<span class="material-symbols-outlined absolute inset-0 opacity-100 group-open:opacity-0">add_circle</span>
+<span class="material-symbols-outlined absolute inset-0 opacity-0 group-open:opacity-100">remove_circle</span>
+</span>
+</summary>
+<p class="mt-4 leading-relaxed text-text-light/80 dark:text-text-dark/80">The number of revisions depends on your chosen plan. Our Basic plan includes up to 5 revisions, while our Pro and Enterprise plans offer unlimited revisions to ensure you are 100% satisfied with the final design.</p>
+</details>
+</div>
+</div>
+</section>
+<section class="py-20"  data-aos="fade-up>
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="relative overflow-hidden rounded-xl bg-primary px-6 py-12 text-center shadow-lg sm:px-12">
+<h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Ready to Elevate Your Brand?</h2>
+<p class="mx-auto mt-4 max-w-2xl text-lg text-white/80">Let's create something amazing together. Contact us today to discuss your project and get a free, no-obligation quote.</p>
+<button class="mt-8 inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-base font-medium text-primary shadow-sm hover:bg-gray-100">
+<span class="truncate">Start Your Project</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (copied from landing page) -->
+  <footer class="bg-primary text-white" id="contact" data-aos="fade-left">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
+        <div class="col-span-2 lg:col-span-2">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-3xl">hub</span>
+            <h2 class="text-xl font-bold">Qodebyte</h2>
+          </div>
+          <p class="mt-4 text-sm text-white/80 max-w-xs">Digital solutions that make you stand out.</p>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Services</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">Web Development</a></li>
+            <li><a class="hover:text-white" href="#">Graphics Subscription</a></li>
+            <li><a class="hover:text-white" href="#">Video Editing</a></li>
+            <li><a class="hover:text-white" href="#">Branding</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Company</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">About Us</a></li>
+            <li><a class="hover:text-white" href="#">Portfolio</a></li>
+            <li><a class="hover:text-white" href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">hello@qodebyte.com</a></li>
+            <li><a class="hover:text-white" href="#">+1 (555) 123-4567</a></li>
+          </ul>
+          <div class="flex mt-4 space-x-4">
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-1.924c-.615 0-1.076.252-1.076.889v1.111h3l-.238 3h-2.762v8h-3v-8h-2v-3h2v-1.923c0-2.022 1.064-3.077 3.461-3.077h2.539v3z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616v.064c0 2.298 1.634 4.218 3.791 4.649-.418.113-.863.174-1.325.174-.304 0-.598-.03-.886-.084.618 1.933 2.411 3.328 4.545 3.364-1.623 1.274-3.666 2.032-5.891 2.032-.382 0-.76-.022-1.131-.066 2.099 1.348 4.594 2.138 7.24 2.138 8.688 0 13.44-7.203 13.44-13.448 0-.204-.005-.407-.013-.61a9.618 9.618 0 0 0 2.323-2.41z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.07 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.44-1.441-1.44z"></path></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 border-t border-white/20 pt-8 text-center text-sm text-white/80">
+        <p>© 2024 Qodebyte Digital Solution. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+      // NAV TOGGLE (required for header mobile menu)
+  const navToggle = document.getElementById('nav-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  navToggle && navToggle.addEventListener('click', () => {
+    if (mobileMenu.classList.contains('hidden')) {
+      mobileMenu.classList.remove('hidden');
+      iconOpen.classList.add('hidden');
+      iconClose.classList.remove('hidden');
+      navToggle.setAttribute('aria-label', 'Close menu');
+    } else {
+      mobileMenu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      navToggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+  
+  // AOS init
+  if (window.AOS) {
+    AOS.init({ duration: 700, once: true, offset: 120, easing: 'ease-out-cubic' });
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Qodebyte - Branding &amp; Identity Design Service</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<!-- AOS (animations) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0050FF",
+                        "accent": "#0AB1FF",
+                        "background-light": "#F5F7FA",
+                        "background-dark": "#0A0A0A",
+                        "text-dark": "#0A0A0A",
+                        "text-light": "#FFFFFF"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+ <!-- Header (from landing page) -->
+  <header class="sticky top-0 z-40 w-full border-b border-gray-200/50 dark:border-gray-800/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm" data-aos="fade-down">
+    <div class="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
+      <!-- left: logo + brand -->
+      <div class="flex items-center gap-3">
+        <a href="#" class="flex items-center gap-3">
+          <img id="site-logo" src="/images/logo.PNG" alt="Qodebyte" style="height:48px;width:auto;object-fit:contain" onerror="this.style.display='none'"/>
+        </a>
+      </div>
+
+      <!-- mobile toggle -->
+      <div class="flex items-center gap-4 md:hidden">
+        <button id="nav-toggle" aria-label="Open menu" class="inline-flex items-center justify-center rounded-md p-2 text-text-muted-light hover:bg-gray-100 dark:hover:bg-gray-800">
+          <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- nav (desktop) + CTA -->
+      <div class="hidden md:flex md:items-center md:gap-6">
+        <nav class="hidden items-center gap-8 md:flex">
+          <!-- explicit color classes added to match landing page (subtle gray + hover primary) -->
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/index.html">Home</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/about.html">About Us</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/service.html">Service</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/contact.html">Contact</a>
+        </nav>
+
+        <!-- KEEP the Get a Free Quote CTA exactly as on the landing page -->
+        <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200/50 dark:border-gray-800/50 bg-background-light/95 dark:bg-background-dark/95">
+      <div class="container mx-auto px-4 py-4">
+        <nav class="flex flex-col gap-2">
+          <!-- mobile links updated to same color family -->
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/index.html">Home</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/about.html">About Us</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/service.html">Service</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/contact.html">Contact</a>
+          <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!-- end header -->
+<main>
+<section class="py-20 md:py-32 bg-white dark:bg-gray-900/50"    data-aos="fade-up">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 @container">
+<div class="flex flex-col-reverse gap-12 @[864px]:flex-row items-center">
+<div class="flex flex-col gap-6 text-center @[864px]:text-left @[864px]:w-1/2">
+<h1 class="text-4xl font-black leading-tight tracking-tighter @[480px]:text-5xl lg:text-6xl">Build an Unforgettable Brand Identity</h1>
+<p class="text-base font-normal leading-normal text-gray-600 dark:text-gray-300 @[480px]:text-lg">We craft powerful branding and identity designs that resonate with your audience, elevate your business, and drive growth.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center @[864px]:justify-start mt-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-text-light text-base font-bold leading-normal tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Get a Free Quote</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary/10 text-primary text-base font-bold leading-normal tracking-wide hover:bg-primary/20 transition-colors">
+<span class="truncate">View Our Work</span>
+</button>
+</div>
+</div>
+<div class="w-full @[864px]:w-1/2">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl" data-alt="Abstract graphic with blue and purple geometric shapes representing branding and design." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVRHr3qjGY8Uq2nnxzv0i7qlN3ASYVDmT-y4kH3KgwmLqH-XBvQpgemc-9Z9Md9wQOlV5-zcZliEhjSXxE1AAr_gitXYbkxBHtwJsK3ON5WGqur-JOFqYOT7H7kyHAjM98dU6w-60LLZNMxs6IoPBmvZZvrAdS2zqeKj2z1O68teWiEmjxIIakLzWl0DB-5O_reKyCnGysqFPtXW-zQlZGG7PNCeGvzZ-dBH9KwSYOowN3EWLpEO1e_pYj7pjQcafrV-rvsGziFwD6");'></div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 bg-background-light dark:bg-background-dark"   data-aos="fade-up">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">What's Included in Our Branding Service</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-300">From the foundational logo to a comprehensive brand system, we provide everything you need to make a lasting impression.</p>
+</div>
+<div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900/50 p-6 text-center items-center">
+<div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">edit_square</span>
+</div>
+<h3 class="text-xl font-bold">Creative Logo Design</h3>
+<p class="text-gray-600 dark:text-gray-300">Unique and memorable logos that capture the essence of your brand and connect with your target audience.</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900/50 p-6 text-center items-center">
+<div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">palette</span>
+</div>
+<h3 class="text-xl font-bold">Comprehensive Brand Kits</h3>
+<p class="text-gray-600 dark:text-gray-300">A complete toolkit with color palettes, typography, and usage guidelines to ensure brand consistency everywhere.</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900/50 p-6 text-center items-center">
+<div class="flex items-center justify-center h-12 w-12 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">layers</span>
+</div>
+<h3 class="text-xl font-bold">Full Identity Systems</h3>
+<p class="text-gray-600 dark:text-gray-300">An all-encompassing visual language including stationery, social media assets, and marketing collateral.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 bg-white dark:bg-gray-900/50"data-aos="fade-up">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Flexible Pricing for Your Needs</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-300">Choose the package that best fits your business goals and budget. We have a solution for every stage of growth.</p>
+</div>
+<div class="mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-sm mx-auto lg:max-w-none">
+<div class="flex flex-col rounded-xl border border-gray-200 dark:border-gray-700 p-8">
+<h3 class="text-lg font-semibold uppercase text-primary">Starter</h3>
+<p class="mt-4 text-4xl font-bold">$1,500</p>
+<p class="mt-1 text-sm text-gray-500">For new businesses &amp; startups</p>
+<ul class="mt-8 space-y-4 text-sm">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>3 Logo Concepts</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Color Palette &amp; Typography</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Basic Brand Guidelines</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gray-400">cancel</span>Business Card Design</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-gray-400">cancel</span>Social Media Kit</li>
+</ul>
+<button class="w-full mt-8 flex cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary/10 text-primary text-base font-bold hover:bg-primary/20 transition-colors">Choose Plan</button>
+</div>
+<div class="relative flex flex-col rounded-xl border-2 border-primary p-8 bg-background-light dark:bg-gray-800/20">
+<div class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2">
+<span class="inline-flex items-center rounded-full bg-primary px-4 py-1 text-sm font-medium text-text-light">Most Popular</span>
+</div>
+<h3 class="text-lg font-semibold uppercase text-primary">Professional</h3>
+<p class="mt-4 text-4xl font-bold">$3,000</p>
+<p class="mt-1 text-sm text-gray-500">For growing businesses</p>
+<ul class="mt-8 space-y-4 text-sm">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>5 Logo Concepts</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Full Color &amp; Typography System</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Comprehensive Brand Guidelines</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Business Card &amp; Stationery</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Social Media Kit</li>
+</ul>
+<button class="w-full mt-8 flex cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary text-text-light text-base font-bold hover:opacity-90 transition-opacity">Choose Plan</button>
+</div>
+<div class="flex flex-col rounded-xl border border-gray-200 dark:border-gray-700 p-8">
+<h3 class="text-lg font-semibold uppercase text-primary">Enterprise</h3>
+<p class="mt-4 text-4xl font-bold">$5,000+</p>
+<p class="mt-1 text-sm text-gray-500">For established companies</p>
+<ul class="mt-8 space-y-4 text-sm">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Unlimited Logo Concepts</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Full Visual Identity System</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Extensive Brand Guidelines</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Full Stationery Suite</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">check_circle</span>Marketing Collateral Design</li>
+</ul>
+<button class="w-full mt-8 flex cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary/10 text-primary text-base font-bold hover:bg-primary/20 transition-colors">Contact Us</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 bg-background-light dark:bg-background-dark "  data-aos="fade-up">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Our Branding Success Stories</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-300">Explore how we've helped businesses like yours build iconic brands that stand out and succeed.</p>
+</div>
+<div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group overflow-hidden rounded-xl bg-white dark:bg-gray-900/50 border border-gray-200 dark:border-gray-700">
+<div class="w-full h-56 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBaS73nLPdiUn44IB2C6JlVxJ1H1zU1DcvKH1Zjfw_TceP2Tz_DTHlhTGdKA8L2a1oyV0vDCSQDUYgREZmIrd3fnVKWAGX6nXFERopZ8l0yvl-QTpEriXpzBb-GoltXIqi00CQpgGyls6_8D0Ywp7y53QDlw6B4bzile2OdPVQriN9rh39Kuom5BTvAOcYyxOTtkHoBmaC9YzUeazpjEExEFrbzI_hBqRKG8Wg2j6hIQTG8SKCuOhaXfiO2SX9yRsNhZx8hYux8mneh')"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold">TechCorp Rebrand</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">A complete brand overhaul for a leading SaaS company, resulting in a 40% increase in brand recognition.</p>
+<a class="inline-flex items-center mt-4 font-semibold text-primary group-hover:underline" href="#">
+                                Read Case Study
+                                <span class="material-symbols-outlined ml-1 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white dark:bg-gray-900/50 border border-gray-200 dark:border-gray-700">
+<div class="w-full h-56 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBaS73nLPdiUn44IB2C6JlVxJ1H1zU1DcvKH1Zjfw_TceP2Tz_DTHlhTGdKA8L2a1oyV0vDCSQDUYgREZmIrd3fnVKWAGX6nXFERopZ8l0yvl-QTpEriXpzBb-GoltXIqi00CQpgGyls6_8D0Ywp7y53QDlw6B4bzile2OdPVQriN9rh39Kuom5BTvAOcYyxOTtkHoBmaC9YzUeazpjEExEFrbzI_hBqRKG8Wg2j6hIQTG8SKCuOhaXfiO2SX9yRsNhZx8hYux8mneh')"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold">Nova Fitness Launch</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">Crafting a vibrant and energetic brand identity for a new fitness app, from logo to launch assets.</p>
+<a class="inline-flex items-center mt-4 font-semibold text-primary group-hover:underline" href="#">
+                                Read Case Study
+                                <span class="material-symbols-outlined ml-1 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white dark:bg-gray-900/50 border border-gray-200 dark:border-gray-700">
+<div class="w-full h-56 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBaS73nLPdiUn44IB2C6JlVxJ1H1zU1DcvKH1Zjfw_TceP2Tz_DTHlhTGdKA8L2a1oyV0vDCSQDUYgREZmIrd3fnVKWAGX6nXFERopZ8l0yvl-QTpEriXpzBb-GoltXIqi00CQpgGyls6_8D0Ywp7y53QDlw6B4bzile2OdPVQriN9rh39Kuom5BTvAOcYyxOTtkHoBmaC9YzUeazpjEExEFrbzI_hBqRKG8Wg2j6hIQTG8SKCuOhaXfiO2SX9yRsNhZx8hYux8mneh')"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold">EcoGoods Packaging</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">Developing a sustainable and appealing brand identity for an eco-friendly consumer products line.</p>
+<a class="inline-flex items-center mt-4 font-semibold text-primary group-hover:underline" href="#">
+                                Read Case Study
+                                <span class="material-symbols-outlined ml-1 transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 bg-white dark:bg-gray-900/50" data-aos="fade-up">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Our Proven Process</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-300">We follow a structured, collaborative process to ensure your brand identity is crafted to perfection, on time and on budget.</p>
+</div>
+<div class="relative mt-16">
+<div aria-hidden="true" class="absolute left-1/2 -translate-x-1/2 h-full w-0.5 bg-gray-200 dark:bg-gray-700 hidden md:block"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
+<div class="flex gap-6 items-start md:justify-end md:text-right">
+<div class="md:order-2">
+<h3 class="text-xl font-bold">Discovery &amp; Strategy</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">We start by diving deep into your business, audience, and goals to build a solid strategic foundation for your brand.</p>
+</div>
+<div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-full bg-primary text-text-light font-bold text-lg md:order-1 relative"><span class="z-10">1</span></div>
+</div>
+<div class="hidden md:block"></div>
+<div class="hidden md:block"></div>
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-full bg-primary text-text-light font-bold text-lg relative"><span class="z-10">2</span></div>
+<div>
+<h3 class="text-xl font-bold">Concept &amp; Design</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">Our creative team develops initial concepts for your logo and visual identity, exploring different styles and directions.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start md:justify-end md:text-right">
+<div class="md:order-2">
+<h3 class="text-xl font-bold">Refinement &amp; Feedback</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">We present the concepts, gather your feedback, and iterate on the designs until we achieve the perfect result.</p>
+</div>
+<div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-full bg-primary text-text-light font-bold text-lg md:order-1 relative"><span class="z-10">3</span></div>
+</div>
+<div class="hidden md:block"></div>
+<div class="hidden md:block"></div>
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-full bg-primary text-text-light font-bold text-lg relative"><span class="z-10">4</span></div>
+<div>
+<h3 class="text-xl font-bold">Delivery &amp; Handoff</h3>
+<p class="mt-2 text-gray-600 dark:text-gray-300">You receive a complete brand package with all final files and guidelines, ready for you to launch and grow.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 bg-background-light dark:bg-background-dark" data-aos="fade-up">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center">
+<h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Frequently Asked Questions</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-300">Have questions? We've got answers. Here are some of the most common things we get asked.</p>
+</div>
+<div class="mt-12 space-y-4">
+<details class="group rounded-lg bg-white dark:bg-gray-900/50 p-6 border border-gray-200 dark:border-gray-700" open="">
+<summary class="flex items-center justify-between cursor-pointer">
+<h3 class="text-lg font-medium">How long does the branding process take?</h3>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 text-gray-600 dark:text-gray-300">
+<p>Our standard branding packages typically take 4-6 weeks from discovery to final delivery. The exact timeline can vary depending on the scope of the project and the speed of feedback and approvals.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-gray-900/50 p-6 border border-gray-200 dark:border-gray-700">
+<summary class="flex items-center justify-between cursor-pointer">
+<h3 class="text-lg font-medium">What files will I receive upon completion?</h3>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 text-gray-600 dark:text-gray-300">
+<p>You will receive a comprehensive package including your logo in all necessary formats (AI, EPS, SVG, PNG, JPG), a detailed brand guidelines document, color codes (HEX, RGB, CMYK), and all other designed assets as specified in your package.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-gray-900/50 p-6 border border-gray-200 dark:border-gray-700">
+<summary class="flex items-center justify-between cursor-pointer">
+<h3 class="text-lg font-medium">Can I request revisions to the designs?</h3>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 text-gray-600 dark:text-gray-300">
+<p>Absolutely. Our process is collaborative. Each package includes a set number of revision rounds to ensure you are completely satisfied with the final designs. We work closely with you to refine the concepts based on your feedback.</p>
+</div>
+</details>
+<details class="group rounded-lg bg-white dark:bg-gray-900/50 p-6 border border-gray-200 dark:border-gray-700">
+<summary class="flex items-center justify-between cursor-pointer">
+<h3 class="text-lg font-medium">Do you offer services beyond branding?</h3>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 text-gray-600 dark:text-gray-300">
+<p>Yes, Qodebyte is a full-service digital agency. Beyond branding, we specialize in web design and development, mobile app creation, and digital marketing services to help your brand grow and succeed online.</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 bg-primary"  data-aos="fade-up">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-3xl font-bold tracking-tight text-text-light sm:text-4xl">Ready to Build Your Brand?</h2>
+<p class="mt-4 text-lg text-blue-100">Let's create a powerful brand identity that sets you apart from the competition. Schedule a free consultation with our experts today.</p>
+<div class="mt-8">
+<button class="flex min-w-[84px] mx-auto cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-white text-primary text-base font-bold leading-normal tracking-wide hover:bg-gray-100 transition-colors">
+<span class="truncate">Schedule Your Free Consultation</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+
+  <!-- Footer (copied from landing page) -->
+  <footer class="bg-primary text-white" id="contact" data-aos="fade-up">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
+        <div class="col-span-2 lg:col-span-2">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-3xl">hub</span>
+            <h2 class="text-xl font-bold">Qodebyte</h2>
+          </div>
+          <p class="mt-4 text-sm text-white/80 max-w-xs">Digital solutions that make you stand out.</p>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Services</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">Web Development</a></li>
+            <li><a class="hover:text-white" href="#">Graphics Subscription</a></li>
+            <li><a class="hover:text-white" href="#">Video Editing</a></li>
+            <li><a class="hover:text-white" href="#">Branding</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Company</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">About Us</a></li>
+            <li><a class="hover:text-white" href="#">Portfolio</a></li>
+            <li><a class="hover:text-white" href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">hello@qodebyte.com</a></li>
+            <li><a class="hover:text-white" href="#">+1 (555) 123-4567</a></li>
+          </ul>
+          <div class="flex mt-4 space-x-4">
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-1.924c-.615 0-1.076.252-1.076.889v1.111h3l-.238 3h-2.762v8h-3v-8h-2v-3h2v-1.923c0-2.022 1.064-3.077 3.461-3.077h2.539v3z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616v.064c0 2.298 1.634 4.218 3.791 4.649-.418.113-.863.174-1.325.174-.304 0-.598-.03-.886-.084.618 1.933 2.411 3.328 4.545 3.364-1.623 1.274-3.666 2.032-5.891 2.032-.382 0-.76-.022-1.131-.066 2.099 1.348 4.594 2.138 7.24 2.138 8.688 0 13.44-7.203 13.44-13.448 0-.204-.005-.407-.013-.61a9.618 9.618 0 0 0 2.323-2.41z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.07 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.44-1.441-1.44z"></path></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 border-t border-white/20 pt-8 text-center text-sm text-white/80">
+        <p>© 2024 Qodebyte Digital Solution. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+      // NAV TOGGLE (required for header mobile menu)
+  const navToggle = document.getElementById('nav-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  navToggle && navToggle.addEventListener('click', () => {
+    if (mobileMenu.classList.contains('hidden')) {
+      mobileMenu.classList.remove('hidden');
+      iconOpen.classList.add('hidden');
+      iconClose.classList.remove('hidden');
+      navToggle.setAttribute('aria-label', 'Close menu');
+    } else {
+      mobileMenu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      navToggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+  
+  // AOS init
+  if (window.AOS) {
+    AOS.init({ duration: 700, once: true, offset: 120, easing: 'ease-out-cubic' });
+  }
+</script>
+
+</body>
+</html>

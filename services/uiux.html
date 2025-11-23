@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UI/UX Design Services - Qodebyte</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<!-- AOS (animations) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0051ff",
+              "accent-sky-blue": "#0AB1FF",
+              "background-light": "#F5F7FA",
+              "background-dark": "#0A0A0A",
+              "text-dark": "#0A0A0A",
+              "text-light": "#FFFFFF",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "0.75rem",
+              xl: "1rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+ <!-- Header (from landing page) -->
+  <header class="sticky top-0 z-40 w-full border-b border-gray-200/50 dark:border-gray-800/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm" data-aos="fade-down">
+    <div class="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
+      <!-- left: logo + brand -->
+      <div class="flex items-center gap-3">
+        <a href="#" class="flex items-center gap-3">
+          <img id="site-logo" src="/images/logo.PNG" alt="Qodebyte" style="height:48px;width:auto;object-fit:contain" onerror="this.style.display='none'"/>
+        </a>
+      </div>
+
+      <!-- mobile toggle -->
+      <div class="flex items-center gap-4 md:hidden">
+        <button id="nav-toggle" aria-label="Open menu" class="inline-flex items-center justify-center rounded-md p-2 text-text-muted-light hover:bg-gray-100 dark:hover:bg-gray-800">
+          <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- nav (desktop) + CTA -->
+      <div class="hidden md:flex md:items-center md:gap-6">
+        <nav class="hidden items-center gap-8 md:flex">
+          <!-- explicit color classes added to match landing page (subtle gray + hover primary) -->
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/index.html">Home</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/about.html">About Us</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/service.html">Service</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/contact.html">Contact</a>
+        </nav>
+
+        <!-- KEEP the Get a Free Quote CTA exactly as on the landing page -->
+        <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200/50 dark:border-gray-800/50 bg-background-light/95 dark:bg-background-dark/95">
+      <div class="container mx-auto px-4 py-4">
+        <nav class="flex flex-col gap-2">
+          <!-- mobile links updated to same color family -->
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/index.html">Home</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/about.html">About Us</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/service.html">Service</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/contact.html">Contact</a>
+          <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!-- end header --> 
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="py-16 sm:py-24" data-aos="flip-up>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="min-h-[480px] flex flex-col gap-8 rounded-xl items-center justify-center text-center p-10 bg-cover bg-center" data-alt="Abstract gradient background with soft shapes related to UI design" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBhjlKRR5Lmil6uc0DPZAxjV6LHWxLKgRMChWVR6NYWnl7kahvvqMF_LggJKqGDNN9kq0O7KQvUR0eWkQLygsZHWYHWvd-5lT7XKPN_QuW1DAGwl7URPyFcKRFMWWZNgYvEwt-IFjr989eScPzEVKTLuBB0R00B8_nNHiqxibLW6BCPWWuH-gzDSQGbff_L6xBDtDXaMeOgvV06Uv4hEfzB6CadK8-QlXjx2CST6oGDuGicB_XrL0a5B2pIGs-AxbX7S2JgOjfAn2Hg');">
+<div class="flex flex-col gap-4 max-w-3xl">
+<h1 class="text-white text-4xl font-extrabold tracking-tight md:text-6xl">Crafting Intuitive and Beautiful Digital Experiences</h1>
+<h2 class="text-white/90 text-lg font-normal md:text-xl">We design user-centric interfaces that drive engagement, satisfaction, and business growth. Let's build something amazing together.</h2>
+</div>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-text-light text-base font-bold tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">Get a Free Quote</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Service Overview -->
+<section class="py-16 sm:py-24 bg-white dark:bg-black/20" data-aos="zoom-in">
+<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-3xl font-bold text-text-dark dark:text-text-light tracking-tight sm:text-4xl">Our UI/UX Design Philosophy</h2>
+<p class="mt-6 text-lg text-text-dark/80 dark:text-text-light/80">At Qodebyte, we believe that great design is more than just aesthetics; it's about creating seamless and meaningful interactions. We solve complex problems by understanding user needs and business goals, resulting in digital products that are not only beautiful but also effective and easy to use.</p>
+</div>
+</section>
+<!-- What's Included -->
+<section class="py-16 sm:py-24" data-aos="zoom-in">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-3xl mx-auto text-center mb-12">
+<h2 class="text-3xl font-bold text-text-dark dark:text-text-light tracking-tight sm:text-4xl">What's Included in Our UI/UX Service</h2>
+</div>
+<div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+<div class="bg-white dark:bg-black/20 p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+<div class="flex items-center justify-center h-12 w-12 rounded-lg bg-primary/20 text-primary mb-5"><span class="material-symbols-outlined">search</span></div>
+<h3 class="text-lg font-bold text-text-dark dark:text-text-light">User Research</h3>
+<p class="mt-2 text-base text-text-dark/80 dark:text-text-light/80">Deep dive into your audience's needs and behaviors to build a solid foundation.</p>
+</div>
+<div class="bg-white dark:bg-black/20 p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+<div class="flex items-center justify-center h-12 w-12 rounded-lg bg-primary/20 text-primary mb-5"><span class="material-symbols-outlined">gesture</span></div>
+<h3 class="text-lg font-bold text-text-dark dark:text-text-light">Wireframing &amp; Prototyping</h3>
+<p class="mt-2 text-base text-text-dark/80 dark:text-text-light/80">Create interactive blueprints to visualize structure and user flow before development.</p>
+</div>
+<div class="bg-white dark:bg-black/20 p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+<div class="flex items-center justify-center h-12 w-12 rounded-lg bg-primary/20 text-primary mb-5"><span class="material-symbols-outlined">devices</span></div>
+<h3 class="text-lg font-bold text-text-dark dark:text-text-light">Mobile &amp; Web Interfaces</h3>
+<p class="mt-2 text-base text-text-dark/80 dark:text-text-light/80">Design pixel-perfect, responsive interfaces for all devices and platforms.</p>
+</div>
+<div class="bg-white dark:bg-black/20 p-8 rounded-xl shadow-sm hover:shadow-lg transition-shadow">
+<div class="flex items-center justify-center h-12 w-12 rounded-lg bg-primary/20 text-primary mb-5"><span class="material-symbols-outlined">rule</span></div>
+<h3 class="text-lg font-bold text-text-dark dark:text-text-light">Usability Testing</h3>
+<p class="mt-2 text-base text-text-dark/80 dark:text-text-light/80">Validate design decisions with real users to ensure an intuitive experience.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Process -->
+<section class="py-16 sm:py-24 bg-white dark:bg-black/20" data-aos="fade-right">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-3xl mx-auto text-center mb-16">
+<h2 class="text-3xl font-bold text-text-dark dark:text-text-light tracking-tight sm:text-4xl">How It Works: Our Design Process</h2>
+</div>
+<div class="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-4">
+<div class="text-center">
+<div class="flex items-center justify-center h-16 w-16 rounded-full bg-primary text-white mx-auto mb-4">
+<span class="text-2xl font-bold">1</span>
+</div>
+<h3 class="text-xl font-bold text-text-dark dark:text-text-light">Discover</h3>
+<p class="mt-2 text-text-dark/80 dark:text-text-light/80">We start by understanding your vision, goals, and target audience through workshops and research.</p>
+</div>
+<div class="text-center">
+<div class="flex items-center justify-center h-16 w-16 rounded-full bg-primary text-white mx-auto mb-4">
+<span class="text-2xl font-bold">2</span>
+</div>
+<h3 class="text-xl font-bold text-text-dark dark:text-text-light">Define</h3>
+<p class="mt-2 text-text-dark/80 dark:text-text-light/80">We synthesize our findings into a clear strategy, defining user flows and information architecture.</p>
+</div>
+<div class="text-center">
+<div class="flex items-center justify-center h-16 w-16 rounded-full bg-primary text-white mx-auto mb-4">
+<span class="text-2xl font-bold">3</span>
+</div>
+<h3 class="text-xl font-bold text-text-dark dark:text-text-light">Design</h3>
+<p class="mt-2 text-text-dark/80 dark:text-text-light/80">Our team brings the vision to life through wireframes, mockups, and interactive prototypes.</p>
+</div>
+<div class="text-center">
+<div class="flex items-center justify-center h-16 w-16 rounded-full bg-primary text-white mx-auto mb-4">
+<span class="text-2xl font-bold">4</span>
+</div>
+<h3 class="text-xl font-bold text-text-dark dark:text-text-light">Deliver</h3>
+<p class="mt-2 text-text-dark/80 dark:text-text-light/80">We provide you with a complete design system and all assets ready for development handoff.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio -->
+<section class="py-16 sm:py-24" data-aos="fade-down">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-3xl mx-auto text-center mb-12">
+<h2 class="text-3xl font-bold text-text-dark dark:text-text-light tracking-tight sm:text-4xl">Our Work in Action</h2>
+<p class="mt-4 text-lg text-text-dark/80 dark:text-text-light/80">Check out some of the successful UI/UX projects we've delivered for our clients.</p>
+</div>
+<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+<div class="group overflow-hidden rounded-xl">
+<img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Screenshot of a modern fintech dashboard UI" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE9mCqNwdXlK-bCH5L1Ja_s12hM3tECeHCASP3cUUVeXJpPFNH0EvEUXJsS_wV1H6LHArrP8G5twLaZ5jiwkaAepfgPV1wqAlKyUW9PDUwN6B_8eaRYA5KKihWSeAE4xHH2qr5WGjy4_2dMu2ki80UOUWcGIFNr0VeDjnJdKac_FUlD0tZmRufe0-ktxZBb2zfV1w_Mc0hjWeLp4nLTgPL9Y8_lINxJfX_1gS2Y72pwmTq0YsoH2gFKkHt9jV0xSNX5K93WBdMVCik"/>
+<div class="p-6 bg-white dark:bg-black/20">
+<h3 class="text-xl font-bold text-text-dark dark:text-text-light">Fintech Platform Redesign</h3>
+<p class="mt-2 text-text-dark/80 dark:text-text-light/80">A complete overhaul of a complex financial dashboard to improve usability and data visualization.</p>
+<a class="inline-block mt-4 text-primary font-bold hover:underline" href="#">View Case Study →</a>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl">
+<img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A person using a mobile e-commerce application" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhPgu1E-oOR9QH4hld284Ts5jrD39nVWi9JfKfM5NEl-fFi0XtCZGjeSj-EAEQghX0hf_oN2X5g5KJHEyIR_ftCOOkIMfGrC_7wTZP4V9891USoXGNSuglrR94V_2CQZ1PsxQTSRr851ZG5OwOtXGIUkT4au1s4eDSoiG8Cps8Vo-XDcgmNcft5MTAnOLFZMcwPza5f1uvF62VWZN3_mAf_wjxrdALVbXtgf1Sa4XVSFCfE2hWQckFPNAmyvVMQc4jNvXgSMHKyCnc"/>
+<div class="p-6 bg-white dark:bg-black/20">
+<h3 class="text-xl font-bold text-text-dark dark:text-text-light">E-commerce Mobile App</h3>
+<p class="mt-2 text-text-dark/80 dark:text-text-light/80">Designing a seamless and engaging shopping experience for a leading online retailer.</p>
+<a class="inline-block mt-4 text-primary font-bold hover:underline" href="#">View Case Study →</a>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl">
+<img class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A clean and minimal SaaS application interface on a laptop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRho7EDT6qOq4LE7rCNM77iYgAJF_X2FMMtHmsVz4jgjMNJ-xS9ypwyPx9QwA4GgP-REf223qzPeI-oW93DkdrYU_RbGmIdFZXxtJvvN1lyV2liNhAvvT1vbjCEDptZ3KicMZYbazPVGChCQf4D-COMGlNBQAr9K0t0VAQKOmbReMvV1RKmgjUl-BK7zycBEVRKxaL1UG45QE_zFfdTVE0BslUJ0ooRVgV5fvRY3ABvAiRuf7VexjdyTPlE1i79wSjpXLM0zMjEGGJ"/>
+<div class="p-6 bg-white dark:bg-black/20">
+<h3 class="text-xl font-bold text-text-dark dark:text-text-light">SaaS Platform UI</h3>
+<p class="mt-2 text-text-dark/80 dark:text-text-light/80">Creating an intuitive and scalable interface for a B2B software-as-a-service product.</p>
+<a class="inline-block mt-4 text-primary font-bold hover:underline" href="#">View Case Study →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="py-16 sm:py-24 bg-white dark:bg-black/20" data-aos="flip-up">
+<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-text-dark dark:text-text-light tracking-tight sm:text-4xl">Frequently Asked Questions</h2>
+</div>
+<div class="space-y-4">
+<details class="group rounded-lg bg-background-light dark:bg-background-dark p-6 [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5">
+<h2 class="font-bold text-text-dark dark:text-text-light">What is the difference between UI and UX design?</h2>
+<span class="relative h-5 w-5 shrink-0"><span class="material-symbols-outlined transition-transform duration-300 group-open:-rotate-180">expand_more</span></span>
+</summary>
+<p class="mt-4 leading-relaxed text-text-dark/80 dark:text-text-light/80">UX (User Experience) Design is about the overall feel of the experience, while UI (User Interface) Design is about how the product's interfaces look and function. We cover both to create a cohesive and effective product.</p>
+</details>
+<details class="group rounded-lg bg-background-light dark:bg-background-dark p-6 [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5">
+<h2 class="font-bold text-text-dark dark:text-text-light">How long does a typical UI/UX design project take?</h2>
+<span class="relative h-5 w-5 shrink-0"><span class="material-symbols-outlined transition-transform duration-300 group-open:-rotate-180">expand_more</span></span>
+</summary>
+<p class="mt-4 leading-relaxed text-text-dark/80 dark:text-text-light/80">Project timelines vary based on complexity, but a typical project can range from 4 to 12 weeks. We provide a detailed timeline after our initial discovery phase.</p>
+</details>
+<details class="group rounded-lg bg-background-light dark:bg-background-dark p-6 [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between gap-1.5">
+<h2 class="font-bold text-text-dark dark:text-text-light">What design tools do you use?</h2>
+<span class="relative h-5 w-5 shrink-0"><span class="material-symbols-outlined transition-transform duration-300 group-open:-rotate-180">expand_more</span></span>
+</summary>
+<p class="mt-4 leading-relaxed text-text-dark/80 dark:text-text-light/80">We primarily use industry-standard tools like Figma and Adobe XD for design and prototyping. This allows for seamless collaboration with your team and easy handoff to developers.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-16 sm:py-24" data-aos="zoom-in">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="bg-primary rounded-xl p-12 text-center">
+<h2 class="text-3xl font-bold text-white sm:text-4xl">Ready to Create an Exceptional User Experience?</h2>
+<p class="mt-4 text-lg text-white/90 max-w-2xl mx-auto">Let's discuss how our UI/UX design services can elevate your digital product and delight your users. Get in touch for a free, no-obligation consultation.</p>
+<button class="mt-8 flex mx-auto min-w-[160px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-white text-primary text-base font-bold tracking-wide hover:bg-white/90 transition-colors">
+<span class="truncate">Schedule a Free Call</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (copied from landing page) -->
+  <footer class="bg-primary text-white" id="contact" data-aos="fade-flip-up">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
+        <div class="col-span-2 lg:col-span-2">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-3xl">hub</span>
+            <h2 class="text-xl font-bold">Qodebyte</h2>
+          </div>
+          <p class="mt-4 text-sm text-white/80 max-w-xs">Digital solutions that make you stand out.</p>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Services</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">Web Development</a></li>
+            <li><a class="hover:text-white" href="#">Graphics Subscription</a></li>
+            <li><a class="hover:text-white" href="#">Video Editing</a></li>
+            <li><a class="hover:text-white" href="#">Branding</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Company</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">About Us</a></li>
+            <li><a class="hover:text-white" href="#">Portfolio</a></li>
+            <li><a class="hover:text-white" href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">hello@qodebyte.com</a></li>
+            <li><a class="hover:text-white" href="#">+1 (555) 123-4567</a></li>
+          </ul>
+          <div class="flex mt-4 space-x-4">
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-1.924c-.615 0-1.076.252-1.076.889v1.111h3l-.238 3h-2.762v8h-3v-8h-2v-3h2v-1.923c0-2.022 1.064-3.077 3.461-3.077h2.539v3z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616v.064c0 2.298 1.634 4.218 3.791 4.649-.418.113-.863.174-1.325.174-.304 0-.598-.03-.886-.084.618 1.933 2.411 3.328 4.545 3.364-1.623 1.274-3.666 2.032-5.891 2.032-.382 0-.76-.022-1.131-.066 2.099 1.348 4.594 2.138 7.24 2.138 8.688 0 13.44-7.203 13.44-13.448 0-.204-.005-.407-.013-.61a9.618 9.618 0 0 0 2.323-2.41z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.07 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.44-1.441-1.44z"></path></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 border-t border-white/20 pt-8 text-center text-sm text-white/80">
+        <p>© 2024 Qodebyte Digital Solution. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+      // NAV TOGGLE (required for header mobile menu)
+  const navToggle = document.getElementById('nav-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  navToggle && navToggle.addEventListener('click', () => {
+    if (mobileMenu.classList.contains('hidden')) {
+      mobileMenu.classList.remove('hidden');
+      iconOpen.classList.add('hidden');
+      iconClose.classList.remove('hidden');
+      navToggle.setAttribute('aria-label', 'Close menu');
+    } else {
+      mobileMenu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      navToggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+  
+  // AOS init
+  if (window.AOS) {
+    AOS.init({ duration: 700, once: true, offset: 120, easing: 'ease-out-cubic' });
+  }
+</script>
+</body></html>

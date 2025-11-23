@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Social Media Management Service - Qodebyte Digital Solution</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<!-- AOS (animations) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0051ff",
+              "background-light": "#f5f6f8",
+              "background-dark": "#0f1523",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#0A0A0A] dark:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+ <!-- Header (from landing page) -->
+  <header class="sticky top-0 z-40 w-full border-b border-gray-200/50 dark:border-gray-800/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm" data-aos="fade-down">
+    <div class="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
+      <!-- left: logo + brand -->
+      <div class="flex items-center gap-3">
+        <a href="#" class="flex items-center gap-3">
+          <img id="site-logo" src="/images/logo.PNG" alt="Qodebyte" style="height:48px;width:auto;object-fit:contain" onerror="this.style.display='none'"/>
+        </a>
+      </div>
+
+      <!-- mobile toggle -->
+      <div class="flex items-center gap-4 md:hidden">
+        <button id="nav-toggle" aria-label="Open menu" class="inline-flex items-center justify-center rounded-md p-2 text-text-muted-light hover:bg-gray-100 dark:hover:bg-gray-800">
+          <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- nav (desktop) + CTA -->
+      <div class="hidden md:flex md:items-center md:gap-6">
+        <nav class="hidden items-center gap-8 md:flex">
+          <!-- explicit color classes added to match landing page (subtle gray + hover primary) -->
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/index.html">Home</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/about.html">About Us</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/service.html">Service</a>
+          <a class="text-sm font-medium text-gray-700 hover:text-primary dark:text-gray-200" href="/contact.html">Contact</a>
+        </nav>
+
+        <!-- KEEP the Get a Free Quote CTA exactly as on the landing page -->
+        <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200/50 dark:border-gray-800/50 bg-background-light/95 dark:bg-background-dark/95">
+      <div class="container mx-auto px-4 py-4">
+        <nav class="flex flex-col gap-2">
+          <!-- mobile links updated to same color family -->
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/index.html">Home</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/about.html">About Us</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/service.html">Service</a>
+          <a class="py-2 px-3 rounded text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800" href="/contact.html">Contact</a>
+          <div class="mt-3">
+  <a href="/modal/qote.html">
+    <button class="w-full rounded-lg h-10 bg-primary text-white font-bold">
+      Get a Free Quote
+    </button>
+  </a>
+</div>
+
+        </nav>
+      </div>
+    </div>
+  </header>
+  <!-- end header --> 
+<main class="flex-grow">
+<div class="px-4 lg:px-10 py-10 lg:py-20">
+<div class="mx-auto flex max-w-[1200px] flex-col gap-16 lg:gap-24">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center text-center lg:text-left" data-aos="flip-up>
+<div class="flex flex-col gap-6 order-2 lg:order-1">
+<div class="flex flex-col gap-4">
+<h1 class="text-[#0c111d] dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Elevate Your Brand with Expert Social Media Management</h1>
+<p class="text-base md:text-lg font-normal leading-normal text-slate-600 dark:text-slate-300">We craft data-driven social media strategies that build communities, drive engagement, and deliver measurable results for your business.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+<button class="flex w-full sm:w-auto min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Book a Free Consultation</span>
+</button>
+<button class="flex w-full sm:w-auto min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary/20 text-primary dark:bg-primary/30 dark:text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">View Pricing</span>
+</button>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<div class="w-full bg-center bg-no-repeat aspect-square lg:aspect-[4/3] bg-cover rounded-xl" data-alt="Abstract vibrant social media icons and charts" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCOfx5VIhFWOeR9idHCvepvwFAaiBcVOqSzNhQHkHb46FQTuPvBFW3G-zUTFxk7ZGtY8-JtaLPZK1I7AAuw1aaWT37_hrAHaZkormF0OmQ_QNlHLAegkJLcg94NSghVgpe6TXtzTH-okK1CHcwv3gKBKMwH0OwAyqc9EhV4QNjN7OeviTIIzBPTlsn1h6bLe0hE0WyOTHYWWuvSk0qR8IZpxfGPjGk8ZXemHydp9Nli7ry6cnRc2u7mkJRDYhg34T-Bq5OE8DbxWH6G');"></div>
+</div>
+</section>
+<!-- Service Overview -->
+<section class="text-center" data-aos="zoom-in">
+<div class="max-w-3xl mx-auto flex flex-col gap-4">
+<h2 class="text-[#0c111d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Unlock Your Brand's Potential</h2>
+<p class="text-base leading-normal text-slate-600 dark:text-slate-300">In today's digital landscape, a strong social media presence is not just an option—it's a necessity. At Qodebyte, we specialize in creating and managing high-impact social media campaigns that connect you with your target audience and turn followers into loyal customers.</p>
+</div>
+</section>
+<!-- What's Included -->
+<section class="flex flex-col gap-8" data-aos="zoom-out">
+<div class="text-center">
+<h2 class="text-[#0c111d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">What's Included in Our Service</h2>
+<p class="text-base text-slate-600 dark:text-slate-300 mt-2">Comprehensive solutions to grow your online presence.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800">
+<span class="material-symbols-outlined text-primary text-3xl">edit_square</span>
+<h3 class="text-lg font-bold text-[#0c111d] dark:text-white">Content Strategy &amp; Creation</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">Tailored content plans, copywriting, and stunning visuals designed to resonate with your audience.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800">
+<span class="material-symbols-outlined text-primary text-3xl">calendar_month</span>
+<h3 class="text-lg font-bold text-[#0c111d] dark:text-white">Daily Posting &amp; Scheduling</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">Consistent posting across all your key platforms, optimized for peak engagement times.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800">
+<span class="material-symbols-outlined text-primary text-3xl">groups</span>
+<h3 class="text-lg font-bold text-[#0c111d] dark:text-white">Community Engagement</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">Proactive interaction with your followers to build a loyal and active community around your brand.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800">
+<span class="material-symbols-outlined text-primary text-3xl">trending_up</span>
+<h3 class="text-lg font-bold text-[#0c111d] dark:text-white">Paid Ad Campaigns</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">Targeted advertising campaigns to accelerate growth, generate leads, and boost conversions.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800">
+<span class="material-symbols-outlined text-primary text-3xl">monitoring</span>
+<h3 class="text-lg font-bold text-[#0c111d] dark:text-white">Performance Analytics</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">In-depth monthly reports tracking key metrics and providing actionable insights for continuous improvement.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800">
+<span class="material-symbols-outlined text-primary text-3xl">support_agent</span>
+<h3 class="text-lg font-bold text-[#0c111d] dark:text-white">Dedicated Account Manager</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">A single point of contact to ensure seamless communication and strategy alignment.</p>
+</div>
+</div>
+</section>
+<!-- Pricing -->
+<section class="flex flex-col gap-8"  data-aos="flip-up">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="text-[#0c111d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Flexible Plans for Every Business</h2>
+<p class="text-base text-slate-600 dark:text-slate-300 mt-2">Choose the package that fits your goals and budget. All plans are customizable.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+<!-- Starter Plan -->
+<div class="flex flex-col p-8 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800 h-full">
+<h3 class="text-xl font-bold text-[#0c111d] dark:text-white">Starter</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-1">For businesses getting started.</p>
+<div class="my-6">
+<span class="text-4xl font-extrabold text-[#0c111d] dark:text-white">$499</span>
+<span class="text-slate-500 dark:text-slate-400">/mo</span>
+</div>
+<ul class="flex-grow space-y-3">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">2 Social Platforms</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">12 Posts per Month</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Basic Community Engagement</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Monthly Performance Report</span></li>
+</ul>
+<button class="flex mt-8 min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary/20 text-primary dark:bg-primary/30 dark:text-white text-base font-bold leading-normal tracking-[0.015em]">Get Started</button>
+</div>
+<!-- Pro Plan -->
+<div class="flex flex-col p-8 bg-white dark:bg-background-dark rounded-xl border-2 border-primary relative h-full">
+<div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full">POPULAR</div>
+<h3 class="text-xl font-bold text-[#0c111d] dark:text-white">Pro</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-1">For growing businesses.</p>
+<div class="my-6">
+<span class="text-4xl font-extrabold text-[#0c111d] dark:text-white">$999</span>
+<span class="text-slate-500 dark:text-slate-400">/mo</span>
+</div>
+<ul class="flex-grow space-y-3">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Up to 4 Social Platforms</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">20 Posts per Month</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Proactive Community Engagement</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Paid Ad Campaign Management</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">In-depth Analytics &amp; Insights</span></li>
+</ul>
+<button class="flex mt-8 min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">Get Started</button>
+</div>
+<!-- Enterprise Plan -->
+<div class="flex flex-col p-8 bg-white dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800 h-full">
+<h3 class="text-xl font-bold text-[#0c111d] dark:text-white">Enterprise</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-1">For large-scale brands.</p>
+<div class="my-6">
+<span class="text-4xl font-extrabold text-[#0c111d] dark:text-white">Custom</span>
+</div>
+<ul class="flex-grow space-y-3">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">All Platforms &amp; Unlimited Posts</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Dedicated Social Media Manager</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Advanced Ad Strategy</span></li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-green-500">check_circle</span><span class="text-sm">Custom Reporting &amp; Strategy Calls</span></li>
+</ul>
+<button class="flex mt-8 min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary/20 text-primary dark:bg-primary/30 dark:text-white text-base font-bold leading-normal tracking-[0.015em]">Contact Us</button>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="flex flex-col gap-8" data-aos="fade-down">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="text-[#0c111d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Our Simple 4-Step Process</h2>
+<p class="text-base text-slate-600 dark:text-slate-300 mt-2">We make it easy to get started and see results quickly.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="flex flex-col items-center text-center p-6">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary font-bold text-xl mb-4">1</div>
+<h3 class="text-lg font-bold mb-2">Discovery &amp; Onboarding</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">We start with a deep dive into your brand, goals, and target audience to lay a solid foundation.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary font-bold text-xl mb-4">2</div>
+<h3 class="text-lg font-bold mb-2">Strategy &amp; Planning</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">Our team develops a custom social media strategy and content calendar for your approval.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary font-bold text-xl mb-4">3</div>
+<h3 class="text-lg font-bold mb-2">Execution &amp; Management</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">We handle all the day-to-day posting, engagement, and campaign management.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary font-bold text-xl mb-4">4</div>
+<h3 class="text-lg font-bold mb-2">Reporting &amp; Optimization</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300">You receive regular reports, and we continuously refine our strategy based on data.</p>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="flex flex-col gap-8" data-aos="fade-left">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="text-[#0c111d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Frequently Asked Questions</h2>
+<p class="text-base text-slate-600 dark:text-slate-300 mt-2">Have questions? We've got answers.</p>
+</div>
+<div class="max-w-3xl mx-auto w-full space-y-4">
+<details class="group rounded-lg bg-white dark:bg-background-dark p-4 border border-gray-200 dark:border-gray-800 cursor-pointer">
+<summary class="flex items-center justify-between font-medium text-[#0c111d] dark:text-white list-none">
+                                Which social media platforms do you manage?
+                                <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-sm text-slate-600 dark:text-slate-300 mt-3">We manage all major platforms, including Facebook, Instagram, Twitter (X), LinkedIn, Pinterest, and TikTok. We will recommend the best platforms for your specific business and industry during our discovery call.</p>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark p-4 border border-gray-200 dark:border-gray-800 cursor-pointer">
+<summary class="flex items-center justify-between font-medium text-[#0c111d] dark:text-white list-none">
+                                How long does it take to see results?
+                                <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-sm text-slate-600 dark:text-slate-300 mt-3">While some metrics like follower growth can be seen within the first month, significant results like increased lead generation and sales typically take 3-6 months. Social media is a long-term strategy, and consistency is key.</p>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark p-4 border border-gray-200 dark:border-gray-800 cursor-pointer">
+<summary class="flex items-center justify-between font-medium text-[#0c111d] dark:text-white list-none">
+                                Can I have access to the social media accounts?
+                                <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-sm text-slate-600 dark:text-slate-300 mt-3">Absolutely! You will always have full ownership and access to all of your social media accounts. We work as an extension of your team, not as a gatekeeper.</p>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark p-4 border border-gray-200 dark:border-gray-800 cursor-pointer">
+<summary class="flex items-center justify-between font-medium text-[#0c111d] dark:text-white list-none">
+                                What is the contract length?
+                                <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="text-sm text-slate-600 dark:text-slate-300 mt-3">We offer flexible month-to-month plans. While we recommend a minimum of 3-6 months to see the best results, you are not locked into a long-term contract.</p>
+</details>
+</div>
+</section>
+<!-- CTA -->
+<section class="bg-primary text-white p-10 lg:p-16 rounded-xl text-center" data-aos="flip-up">
+<div class="max-w-2xl mx-auto flex flex-col items-center gap-6">
+<h2 class="text-3xl lg:text-4xl font-bold leading-tight">Ready to Dominate Social Media?</h2>
+<p class="text-base lg:text-lg">Let's build a powerful social media presence that drives real business growth. Schedule your free, no-obligation consultation today.</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-white text-primary text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Book a Free Consultation</span>
+</button>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer (copied from landing page) -->
+  <footer class="bg-primary text-white" id="contact" data-aos="fade-left">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
+        <div class="col-span-2 lg:col-span-2">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-3xl">hub</span>
+            <h2 class="text-xl font-bold">Qodebyte</h2>
+          </div>
+          <p class="mt-4 text-sm text-white/80 max-w-xs">Digital solutions that make you stand out.</p>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Services</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">Web Development</a></li>
+            <li><a class="hover:text-white" href="#">Graphics Subscription</a></li>
+            <li><a class="hover:text-white" href="#">Video Editing</a></li>
+            <li><a class="hover:text-white" href="#">Branding</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Company</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">About Us</a></li>
+            <li><a class="hover:text-white" href="#">Portfolio</a></li>
+            <li><a class="hover:text-white" href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold tracking-wider">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/80">
+            <li><a class="hover:text-white" href="#">hello@qodebyte.com</a></li>
+            <li><a class="hover:text-white" href="#">+1 (555) 123-4567</a></li>
+          </ul>
+          <div class="flex mt-4 space-x-4">
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-1.924c-.615 0-1.076.252-1.076.889v1.111h3l-.238 3h-2.762v8h-3v-8h-2v-3h2v-1.923c0-2.022 1.064-3.077 3.461-3.077h2.539v3z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616v.064c0 2.298 1.634 4.218 3.791 4.649-.418.113-.863.174-1.325.174-.304 0-.598-.03-.886-.084.618 1.933 2.411 3.328 4.545 3.364-1.623 1.274-3.666 2.032-5.891 2.032-.382 0-.76-.022-1.131-.066 2.099 1.348 4.594 2.138 7.24 2.138 8.688 0 13.44-7.203 13.44-13.448 0-.204-.005-.407-.013-.61a9.618 9.618 0 0 0 2.323-2.41z"></path></svg></a>
+            <a class="text-white/80 hover:text-white" href="#"><svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.07 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.441 1.441 1.441 1.441-.645 1.441-1.441-.645-1.44-1.441-1.44z"></path></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-16 border-t border-white/20 pt-8 text-center text-sm text-white/80">
+        <p>© 2024 Qodebyte Digital Solution. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+      // NAV TOGGLE (required for header mobile menu)
+  const navToggle = document.getElementById('nav-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  navToggle && navToggle.addEventListener('click', () => {
+    if (mobileMenu.classList.contains('hidden')) {
+      mobileMenu.classList.remove('hidden');
+      iconOpen.classList.add('hidden');
+      iconClose.classList.remove('hidden');
+      navToggle.setAttribute('aria-label', 'Close menu');
+    } else {
+      mobileMenu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      navToggle.setAttribute('aria-label', 'Open menu');
+    }
+  });
+  
+  // AOS init
+  if (window.AOS) {
+    AOS.init({ duration: 700, once: true, offset: 120, easing: 'ease-out-cubic' });
+  }
+</script>
+</body>
+</html>
